@@ -1,0 +1,16 @@
+[
+  {
+    "messageId": "4829104928",
+    "messageHash": "48:1:HELLO",
+    "recipient": "+27836785653",
+    "messageContent": "Hello world!",
+    "status": "message successfully sent."
+  },
+  {
+    "messageId": "9102938475",
+    "messageHash": "91:2:NEXTONE",
+    "recipient": "+27721234567",
+    "messageContent": "Nextone test message.",
+    "status": "Message successfully stored."
+  }
+]
