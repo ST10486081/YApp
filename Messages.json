@@ -1,0 +1,35 @@
+[ 
+
+  { 
+
+    "messageNumber": 1, 
+
+    "messageId": "0683350169", 
+
+    "recipient": "+27 68 335 0169", 
+
+    "content": "Did you get the cake?", 
+
+    "hash": "DID_1", 
+
+    "flag": "Sent" 
+
+  }, 
+
+  { 
+
+    "messageNumber": 2, 
+
+    "messageId": "0610167625", 
+
+    "recipient": "+27 61 016 7625", 
+
+    "content": "Where are you? You are late!I have asked you to be on time.", 
+
+    "hash": "WHE_2", 
+
+    "flag": "Stored" 
+
+  } 
+
+] 

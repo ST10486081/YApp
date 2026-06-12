@@ -1,0 +1,26 @@
+[
+  {
+    "messageNumber": 1,
+    "messageId": "0750167318",
+    "recipient": "+27 75 016 7318",
+    "content": "Hey Thando, i would like to order some sneakers. ",
+    "hash": "HEY_1",
+    "flag": "Sent"
+  },
+  {
+    "messageNumber": 2,
+    "messageId": "0683350169",
+    "recipient": "+27 68 335 0169",
+    "content": "Hey ma, i just got back home from school.",
+    "hash": "HEY_2",
+    "flag": "Stored"
+  },
+  {
+    "messageNumber": 3,
+    "messageId": "0721140984",
+    "recipient": "+27 72 114 0984",
+    "content": "Hey Tata, you good?",
+    "hash": "HEY_3",
+    "flag": "Delete"
+  }
+]
